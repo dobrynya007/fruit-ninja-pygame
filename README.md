@@ -14,7 +14,7 @@
 ## Установка и запуск
 
 ```bash
-git clone [https://github.com/dobrynya007/fruit-ninja-pygame.git](https://github.com/dobrynya007/fruit-ninja-pygame.git)
+git clone https://github.com/dobrynya007/fruit-ninja-pygame.git
 cd fruit-ninja-pygame
 python3 -m venv .venv
 source .venv/bin/activate
